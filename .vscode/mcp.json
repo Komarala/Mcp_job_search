@@ -1,0 +1,16 @@
+{
+	"servers": {
+		"linkedin": {
+			"type": "stdio",
+			"command": "python",
+			"args": [
+				"D:\\Projects\\Mcp_job_search\\src\\linkedin_tools.py"
+			],
+			"env": {
+				"LINKEDIN_EMAIL": "${env:LINKEDIN_EMAIL}",
+				"LINKEDIN_PASSWORD": "${env:LINKEDIN_PASSWORD}"
+			}
+		}
+	},
+	"inputs": []
+}

@@ -1,0 +1,12 @@
+[project]
+name = "mcp-job-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=0.1.0",
+    "mcp[cli]>=1.21.0",
+    "requests>=2.31.0",
+    "linkedin-api>=2.0.0"
+]
