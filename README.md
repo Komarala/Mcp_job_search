@@ -153,7 +153,7 @@ Use these as reference for MCP tool requests (actual calling shape depends on yo
 		"args": { "keywords": "AI", "location_name": "Germany", "limit": 10 }
 	}
 }
-``;
+```
 
 4) Get current user profile (if supported by your account)
 ```json
