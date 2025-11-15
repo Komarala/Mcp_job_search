@@ -10,6 +10,12 @@
 				"LINKEDIN_EMAIL": "${env:LINKEDIN_EMAIL}",
 				"LINKEDIN_PASSWORD": "${env:LINKEDIN_PASSWORD}"
 			}
+		},
+		"docs": {
+			"type": "stdio",
+			"command": "python",
+			"args": ["D:\\Projects\\Mcp_job_search\\src\\doc_tools.py"],
+			"env": {}
 		}
 	},
 	"inputs": []

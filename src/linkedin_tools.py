@@ -20,7 +20,8 @@ import os
 
 try:
     # Newer versions of the mcp package may not export ToolError from fastmcp
-    from mcp.server.fastmcp import FastMCP, ToolError  # type: ignore
+    from mcp.server.fastmcp import FastMCP  # type: ignore
+    from mcp.server.fastmcp.exceptions import ToolError
 except ImportError:  # Fallback if ToolError symbol moved/removed
     from mcp.server.fastmcp import FastMCP  # type: ignore
     class ToolError(Exception):
